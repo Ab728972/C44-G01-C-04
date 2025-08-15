@@ -18,7 +18,6 @@
         static void ChangeValue(int x) { x = 20; }
         static void ChangeValueRef(ref int x) { x = 20; }
         #endregion
-
         #region Question 2
         static void ReferenceTypeExample()
         {
@@ -30,6 +29,12 @@
         }
         static void ChangeArray(int[] a) { a[0] = 100; }
         static void ReplaceArray(ref int[] a) { a = new int[5]; }
+        #endregion
+        #region Question 3
+        static (int sum, int diff) Calculate(int a, int b, int c, int d)
+        {
+            return (a + b + c + d, (a + b) - (c + d));
+        }
         #endregion
     }
 }
