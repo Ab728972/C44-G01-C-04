@@ -36,5 +36,17 @@
             return (a + b + c + d, (a + b) - (c + d));
         }
         #endregion
+        #region Question 4
+        static int SumDigits(int num)
+        {
+            int sum = 0;
+            while (num > 0)
+            {
+                sum += num % 10;
+                num /= 10;
+            }
+            return sum;
+        }
+        #endregion
     }
 }
