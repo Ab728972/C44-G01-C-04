@@ -18,5 +18,18 @@
         static void ChangeValue(int x) { x = 20; }
         static void ChangeValueRef(ref int x) { x = 20; }
         #endregion
+
+        #region Question 2
+        static void ReferenceTypeExample()
+        {
+            int[] arr = { 1, 2, 3 };
+            ChangeArray(arr);
+            Console.WriteLine(arr[0]);
+            ReplaceArray(ref arr);
+            Console.WriteLine(arr.Length);
+        }
+        static void ChangeArray(int[] a) { a[0] = 100; }
+        static void ReplaceArray(ref int[] a) { a = new int[5]; }
+        #endregion
     }
 }
