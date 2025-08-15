@@ -57,5 +57,16 @@
             return true;
         }
         #endregion
+        #region Question 6
+        static void GetMinMax(int[] arr, out int min, out int max)
+        {
+            min = max = arr[0];
+            foreach (int n in arr)
+            {
+                if (n < min) min = n;
+                if (n > max) max = n;
+            }
+        }
+        #endregion
     }
 }
