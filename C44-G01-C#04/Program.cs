@@ -77,5 +77,14 @@
             return result;
         }
         #endregion
+        #region Question 8
+        static string ChangeChar(string s, int pos, char c)
+        {
+            if (pos < 0 || pos >= s.Length) return s;
+            char[] chars = s.ToCharArray();
+            chars[pos] = c;
+            return new string(chars);
+        }
+        #endregion
     }
 }
